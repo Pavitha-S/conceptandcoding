@@ -1,0 +1,18 @@
+package com.conceptandcoding.springbootplaylist.video5;
+
+import org.springframework.stereotype.Component;
+
+@Component
+public class LifeCycleOfBean {
+	
+	
+	
+	
+	LifeCycleOfBean()
+	{
+		System.out.println("Bean of Life Cycle Of bean");
+	}
+	
+	
+
+}

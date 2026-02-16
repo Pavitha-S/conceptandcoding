@@ -1,0 +1,15 @@
+package com.conceptandcoding.springbootplaylist;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.context.annotation.ComponentScan;
+
+@SpringBootApplication
+//@ComponentScan(basePackages="com.conceptandcoding.springbootplaylist.video5")
+public class SpringbootplaylistsApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(SpringbootplaylistsApplication.class, args);
+	}
+
+}

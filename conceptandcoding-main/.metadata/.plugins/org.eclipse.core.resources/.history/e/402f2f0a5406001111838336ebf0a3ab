@@ -1,0 +1,17 @@
+package com.conceptandcoding.springbootplaylist.video5;
+
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.Configuration;
+
+@Configuration
+public class UserBeanConfiguration {
+	
+	
+	@Bean
+	public User createUserObject()
+	{
+		return new User("DefaultUsername","DefaultPassword");
+	}
+	
+
+}

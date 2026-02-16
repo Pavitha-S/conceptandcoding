@@ -1,0 +1,26 @@
+package com.conceptandcoding.springbootplaylist.video5;
+
+import org.springframework.stereotype.Component;
+import org.springframework.stereotype.Controller;
+
+// Bean and its life cycle
+
+
+@Component
+public class Video5 {
+	
+	String name;
+	int id;
+	
+	Video5()
+	{
+		
+	}
+	
+	Video5(String name, int id)
+	{
+		this.name=name;
+		this.id=id;
+	}
+
+}

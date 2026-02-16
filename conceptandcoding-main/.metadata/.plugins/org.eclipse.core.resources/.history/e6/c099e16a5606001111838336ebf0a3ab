@@ -1,0 +1,10 @@
+package com.conceptandcoding.springbootplaylist;
+
+public class BasePackage {
+	
+	BasePackage()
+	{
+		System.out.println("Checking the componentscan basepackage");
+	}
+
+}

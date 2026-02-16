@@ -1,0 +1,5 @@
+package com.conceptandcoding.springbootplaylist.video5;
+
+public class UserBeanConfiguration {
+
+}

@@ -1,0 +1,15 @@
+package com.conceptandcoding.springbootplaylist.video5;
+
+public class User {
+	
+	String username;
+	String useremail;
+	
+	User(String username,String useremail)
+	{
+		this.username=username;
+		this.useremail=useremail;
+		
+	}
+
+}
